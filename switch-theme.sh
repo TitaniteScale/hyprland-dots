@@ -7,7 +7,7 @@ THEMES_DIR="$HOME/.config/hypr/themes"
 SELECTOR_FILE="$THEMES_DIR/theme-selector.conf"
 
 # Available themes
-AVAILABLE_THEMES=("kamigawa-dragon" "gruvbox")
+AVAILABLE_THEMES=("kanagawa-dragon" "gruvbox")
 
 # Function to display usage
 show_usage() {
@@ -55,7 +55,7 @@ update_theme() {
 # Change the theme by uncommenting the desired theme line below
 
 # Available themes:
-# - kamigawa-dragon: Original color scheme from your config
+# - kanagawa-dragon: Original color scheme from your config
 # - gruvbox: Dark Gruvbox color scheme
 
 # Current active theme (uncomment one):
